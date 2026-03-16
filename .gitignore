@@ -1,0 +1,25 @@
+# C# / .NET
+[Oo]bj/
+[Bb]in/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.code-workspace
+
+# Mac
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+
+# appsettings.Development.json is often ignored to avoid committing local dev settings (uncomment if needed)
+# appsettings.Development.json
